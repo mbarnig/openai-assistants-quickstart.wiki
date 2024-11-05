@@ -19,4 +19,12 @@ Recognizing tables: 100%|██████████████████�
 Saved markdown to the D:/Python/Marker/1990.md\1990 folder
 Total time: 1040.2626860141754
 ```
+Multiple processing :    `
+`marker /path/to/input/folder /path/to/output/folder`    
+Example:
+```
+PS C:\Users\Marco BARNIG>
+cd  Documents\OpenAI\Marker
+marker pdf md 
+```
 
